@@ -1,0 +1,151 @@
+========================================================================
+GYPSY BARD（吉普赛铃鼓）— 简谱转写的纯文本谱
+LLM-friendly plain-text transcription of the jianpu sheet
+========================================================================
+
+[基本信息 / Metadata]
+标题        : Gypsy Bard（吉普赛铃鼓）
+性质        : 《小马宝莉》同人歌曲 (My Little Pony fan song)
+词曲        : Griffin Lewis
+演唱        : Jenny Nicholson
+伴奏        : Lenich / Kiyra
+原谱        : 简谱图片 1 张；制谱 C.R.Infinity Limit（无极边界），2018-12-03，qupu123.com
+调号        : 1 = Ab（降A大调；调号 4 个降号：Bb Eb Ab Db；全曲无临时变音）
+拍号        : 4/4
+速度        : 四分音符 = 120 BPM
+小节数      : 25（单声部旋律 + 歌词，无前奏/间奏/反复/尾声记号）
+音域        : Eb4（低音5）~ F5（中音6），共用到 9 个音高
+
+[记谱约定 / Token grammar]
+每个小节一行（行首 Mxx | 为小节号），小节内各拍用 ' / ' 分隔，每拍 4 个十六分单位。
+一个 token 由三部分组成: 音级 + 音区 + 时值
+  音级  1 2 3 4 5 6 7 = do re mi fa sol la si；0 = 休止符
+  音区  无后缀 = 中音区（简谱无点）；后缀 ',' = 低音区（简谱数字下方一点，低八度）
+  时值  s = 十六分音符(1/16 拍=1 单位)   e = 八分音符(2 单位)   e. = 附点八分(3 单位)
+        q = 四分音符(4 单位)             q. = 附点四分(6 单位)  h = 二分音符(8 单位)
+  延音  token 末尾 '~' = 延音线(tie)：与后一个同音高 token 连成一次持续发声，后音不重新起音
+  例:   6,e = 低音6 的八分音符 ;  1e. = 中音1 的附点八分 ;  0s = 十六分休止 ;  5s~ = 十六分5 连到下一音
+
+  固定音高对照:  1=Ab4  2=Bb4  3=C5  4=Db5  5=Eb5  6=F5  7=G5
+                低音区:  6,=F4  5,=Eb4  3,=C4  (本曲低音区只用到 6, 5, 3)
+
+  歌词行(L:)  : 与上方 M 行逐 token 对齐（同样 ' / ' 分拍）；'*' = 休止(无词)；'~' = 该音是延音线后半，延续上一音的词
+
+[逐小节文本谱 / Score: 25 measures]
+
+M01 | 0q / 0q / 0e. 1s / 6,e 1e
+L   | * / * / * (Oh) / When you're
+
+M02 | 2e 3e / 2s 1e. / 3e 6,e / 6,e 1e
+L   | rife with / de- va- / sta- tion, / There's a
+
+M03 | 2e 3e / 2s 1e. / 6,e 5,e / 1e 2e
+L   | sim- ple / ex- pla- / na- tion: / You're a
+
+M04 | 3e 3e / 3e 2e / 5e 6,e / 6,e 1e
+L   | toy- ma- / kers' cre- / a- tion, / trapped in-
+
+M05 | 2e 3e / 2s 1e. / 1e 0e / 2e 1e
+L   | side a / cry- stal / ball. * / And which-
+
+M06 | 6,e 1e / 1s 6,e. / 2e 3e / 2e 1e
+L   | e- ver / way he / tilts it, / Know that
+
+M07 | 3e 5e / 3s 2e. / 6,e 5,e / 1e 2e
+L   | we must / be re- / sil- ient. / We won't
+
+M08 | 3e 3e / 3s 2e. / 5e 6,e / 6,e 1e
+L   | let them / break our / spi- rits, / As we
+
+M09 | 2e 3e / 2e 1e / 1q / 0q
+L   | sing our / sil- ly / song. / *
+
+M10 | 0e 6,e / 6,e 5,s 6,s / 1e 6,e / 5,s 3,s 0s 3,s
+L   | * When / I was a / lit- tle / fil- ly, * a
+
+M11 | 6,e 6,e / 6,e 5,s 6,s / 1e 6,e / 5,s 3,s 6,s 1s
+L   | gal- lo- / ping blaze over- / took my / ci- ty. So they
+
+M12 | 2e 2s 2s / 2e 1s 2s / 3e 2e / 1e 1e
+L   | ship- ped me / off to the / or- pha- / nage. Said,
+
+M13 | 2e 2e / 2e 1s 2s / 3e 2e / 1q
+L   | ditch those / roots if you / wanna fit / in.
+
+M14 | 5e 3s 5s~ / 5e 3e / 4e 3e / 2e 1e
+L   | So I dug / ~ one / thou- sand / holes and
+
+M15 | 2e 1e / 2e 1e / 3e 2e / 1e 1e
+L   | cut a / rug with / or- phan / foals. Now
+
+M16 | 5s 5e 5s / 4e 4s 4s / 3s 3s 3s 3s / 2e 2s 2s
+L   | me- mo- ries are / blurred, and their / fa- ces are ob- / scured, but I
+
+M17 | 1e 1s 1s / 3s 2s 1e / 1e 0e / 6,e 1e
+L   | still know the / words to this / song. * / When you've
+
+M18 | 2e 3e / 2s 1e. / 3e 6,e / 6,e 1e
+L   | bun- gled / all your / ban- gles, / And your
+
+M19 | 2e 3e / 2s 1e 6,s~ / 6,e 5,e / 1e 2e
+L   | loved ones / have been man- / ~ gled, / Li- sten
+
+M20 | 3e 3e / 3s 2e. / 5e 6,e / 6,e 1e
+L   | to the / jin- gle / jan- gle, / of my
+
+M21 | 2e 3e / 2e 1e / 1q / 2e 1e
+L   | gy- psy / tam- bou- / rine. / 'Cau- se
+
+M22 | 6,e 1e / 1s 6,e. / 2e 3e / 2e 1e
+L   | these chords / are hypno- / ti- zing, / And the
+
+M23 | 3e 5e / 3s 2e. / 6,e 5,e / 1e 2e
+L   | whole world's / har- mo- / ni- zing, / So please
+
+M24 | 3e 3e / 3e 2e / 5e 6,e / 6,e 1e
+L   | chil- dren / stop your / cry- ing, / And just
+
+M25 | 2e 3e / 2e 1e / 1q / 0q
+L   | sing a- / long with / me. / *
+
+[乐句结构 / Phrasing]
+  M01-M03  引子句  : 两拍休止后弱起 '(Oh) When you're' 进入，落在 'de-va-sta-tion / ex-pla-na-tion'
+  M04-M06  主歌 A1 : 'toymakers' creation ... Know that'
+  M07-M09  主歌 A2 : 'we must be resilient ... sing our silly song.'
+  M10-M11  过渡句  : 低音区十六分音符动机（0e 6,e / 6,e 5,s 6,s / ...）
+  M12-M15  主歌 B1 : 'shipped me off ... orphan foals. Now'
+  M16-M18  切分句 1: 'memories are blurred ... When you've'
+  M19-M21  切分句 2: 'loved ones have been mangled ... tambourine.'
+  M22-M25  再现+结尾: 'these chords are hypnotizing ... sing along with me.'（M25 末 0q 收束）
+
+  全曲反复出现的三个核心节奏型:
+   R1 (主歌型):  e e / s e. / e e / e e       例: M02 2e 3e 2s 1e. 3e 6,e 6,e 1e
+   R2 (过渡型):  e e / e s s / e e / s s s s   例: M10 0e 6,e 6,e 5,s 6,s 1e 6,e 5,s 3,s 0s 3,s
+   R3 (切分型):  s e s / e s s / s s s s / e s s  例: M16 5s 5e 5s 4e 4s 4s 3s 3s 3s 3s 2e 2s 2s
+
+[ABC 记谱 / ABC notation 2.1]
+（L:1/16 下：无后缀=十六分，2=八分，3=附点八分，4=四分；z=休止；'-'=延音线；K:Ab 已含四个降号）
+
+X:1
+T:Gypsy Bard
+C:Griffin Lewis (words & music) / sung by Jenny Nicholson
+Z:Transcribed from the jianpu sheet by C.R.Infinity Limit (2018-12-03) - jianpu 1=Ab
+M:4/4
+L:1/16
+Q:1/4=120
+K:Ab
+z4 z4 z3 A F2 A2 | B2 c2 B A3 c2 F2 F2 A2 | B2 c2 B A3 F2 E2 A2 B2 | c2 c2 c2 B2 e2 F2 F2 A2 |
+B2 c2 B A3 A2 z2 B2 A2 | F2 A2 A F3 B2 c2 B2 A2 | c2 e2 c B3 F2 E2 A2 B2 | c2 c2 c B3 e2 F2 F2 A2 |
+B2 c2 B2 A2 A4 z4 | z2 F2 F2 E F A2 F2 E C z C | F2 F2 F2 E F A2 F2 E C F A | B2 B B B2 A B c2 B2 A2 A2 |
+B2 B2 B2 A B c2 B2 A4 | e2 c e- e2 c2 d2 c2 B2 A2 | B2 A2 B2 A2 c2 B2 A2 A2 | e e2 e d2 d d c c c c B2 B B |
+A2 A A c B A2 A2 z2 F2 A2 | B2 c2 B A3 c2 F2 F2 A2 | B2 c2 B A2 F- F2 E2 A2 B2 | c2 c2 c B3 e2 F2 F2 A2 |
+B2 c2 B2 A2 A4 B2 A2 | F2 A2 A F3 B2 c2 B2 A2 | c2 e2 c B3 F2 E2 A2 B2 | c2 c2 c2 B2 e2 F2 F2 A2 |
+B2 c2 B2 A2 A4 z4 |]
+
+[转写备注 / Notes]
+ 1. 音高、时值均按原图逐小节识读；25 个小节的时值总和全部 = 4 拍（16 个十六分单位）。
+ 2. M01 的 '(Oh)' 按位置判读为弱起十六分音符 1s（其前为附点八分休止 0e.），'When you're' 落在 6,e 1e。
+ 3. M16 原谱歌词处 'ries are' 挤在第 3 个 5s 下方（'ries' 带排版下划线瑕疵），
+    故该处 14 个音节对应 13 个音符：'ries are' 两词共用 5s 这一个音；若按一字一音演唱则与谱面音符数不符。
+ 4. 原谱有两处延音线: M14 的 'dug'（5s~5e，共 3 个单位）与 M19 的 'man-'（6,s~6,e，共 3 个单位）。
+ 5. 原图无力度、无反复、无休止小节补记；M25 末尾为终止双线。

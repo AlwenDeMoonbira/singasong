@@ -1,0 +1,5 @@
+# CubeIDE 2.3.0 on Windows: avoid CreateProcessW error 87 when these
+# identity variables contain non-ASCII characters. Only affects build children.
+ifeq ($(OS),Windows_NT)
+unexport COMPUTERNAME LOGONSERVER USERDOMAIN USERDOMAIN_ROAMINGPROFILE USERNAME
+endif

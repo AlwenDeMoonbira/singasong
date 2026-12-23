@@ -1,0 +1,4 @@
+../Core/Src/BuzzerPlayer.c:6:13:BuzzerPlayer_SetFrequency	10
+../Core/Src/BuzzerPlayer.c:35:13:BuzzerPlayer_SetNote	1
+../Core/Src/BuzzerPlayer.c:43:6:BuzzerPlayer_Stop	7
+../Core/Src/BuzzerPlayer.c:52:6:BuzzerPlayer_Play	2
